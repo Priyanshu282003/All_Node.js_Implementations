@@ -1,0 +1,10 @@
+1768375337731: got new request
+1768375338115: got new request
+1768417682420 : /
+1768417682550 : /favicon.ico
+1768417699040 : /about
+1768417699081 : /favicon.ico
+1768421482330: GET : /about
+1768421482722: GET : /favicon.ico
+1768421494860: GET : /
+1768421494957: GET : /favicon.ico
